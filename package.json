@@ -1,0 +1,24 @@
+{
+  "name": "hrm-playwright_ts-enterprisebdd-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JintoGeorge/hrm-playwright_ts-Enterprisebdd-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JintoGeorge/hrm-playwright_ts-Enterprisebdd-framework/issues"
+  },
+  "homepage": "https://github.com/JintoGeorge/hrm-playwright_ts-Enterprisebdd-framework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10"
+  }
+}
